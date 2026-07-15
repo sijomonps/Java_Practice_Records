@@ -46,8 +46,5 @@ public class PasswordStrength {
         } else {
             System.out.println("Password is Invalid");
         }
-
-        // Close Scanner
-        s.close();
     }
 }
