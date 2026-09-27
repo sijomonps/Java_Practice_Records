@@ -1,3 +1,5 @@
+// Date: 20-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -17,6 +19,7 @@ public class Task13_FindLargestOfThreeNumbers {
         System.out.print("Enter third number: ");
         int c = sc.nextInt();
 
+        // Find largest number
         if (a >= b && a >= c) {
             System.out.println("Largest = " + a);
         }

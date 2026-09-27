@@ -1,3 +1,5 @@
+// Date: 09-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -18,6 +20,7 @@ public class Task6_FindMaximumElementInArray {
             arr[i] = sc.nextInt();
         }
 
+        // Find largest element
         int largest = arr[0];
 
         for (int i = 1; i < n; i++) {

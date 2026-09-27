@@ -1,3 +1,5 @@
+// Date: 12-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -14,6 +16,7 @@ public class Task8_ArithmeticOperations {
         System.out.print("Enter second number: ");
         int b = sc.nextInt();
 
+        // Perform operations
         int addition = a + b;
         int subtraction = a - b;
         int multiplication = a * b;

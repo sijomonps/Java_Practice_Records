@@ -1,3 +1,5 @@
+// Date: 21-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -11,6 +13,7 @@ public class Task14_MultiplicationTable {
         System.out.print("Enter a number: ");
         int number = sc.nextInt();
 
+        // Print multiplication table
         for (int i = 1; i <= 10; i++) {
             System.out.println(number + " x " + i + " = " + (number * i));
         }

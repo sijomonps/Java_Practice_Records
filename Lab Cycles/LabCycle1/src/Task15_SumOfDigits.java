@@ -1,3 +1,5 @@
+// Date: 23-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -13,6 +15,7 @@ public class Task15_SumOfDigits {
 
         int sum = 0;
 
+        // Loop to extract each digit
         while (number > 0) {
             int digit = number % 10;
             sum = sum + digit;

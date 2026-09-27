@@ -1,3 +1,5 @@
+// Date: 02-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -7,14 +9,14 @@ public class Task1_Student_Information {
 
         Scanner sc = new Scanner(System.in);
 
-        // Reading input
+        // Read student details
         System.out.print("Enter Name: ");
         String name = sc.nextLine();
 
         System.out.print("Enter Roll Number: ");
         int rollNo = sc.nextInt();
 
-        sc.nextLine(); // Clears the leftover newline
+        sc.nextLine();
 
         System.out.print("Enter Course: ");
         String course = sc.nextLine();
@@ -22,7 +24,7 @@ public class Task1_Student_Information {
         System.out.print("Enter Percentage: ");
         double percentage = sc.nextDouble();
 
-        // Display Output
+        // Display details
         System.out.println("\nStudent Details");
         System.out.println("----------------------");
         System.out.println("Name       : " + name);

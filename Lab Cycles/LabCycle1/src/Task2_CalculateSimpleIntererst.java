@@ -1,3 +1,5 @@
+// Date: 03-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -7,7 +9,7 @@ public class Task2_CalculateSimpleIntererst {
 
         Scanner sc = new Scanner(System.in);
 
-        // Input
+        // Read input
         System.out.print("Enter Principal: ");
         double principal = sc.nextDouble();
 
@@ -17,12 +19,12 @@ public class Task2_CalculateSimpleIntererst {
         System.out.print("Enter Time: ");
         double time = sc.nextDouble();
 
-        // Calculation
+        // Calculate simple interest and amount
         double simpleInterest = (principal * rate * time) / 100;
 
         double amount = principal + simpleInterest;
 
-        // Output
+        // Display results
         System.out.println("Simple Interest = " + simpleInterest);
         System.out.println("Amount = " + amount);
 

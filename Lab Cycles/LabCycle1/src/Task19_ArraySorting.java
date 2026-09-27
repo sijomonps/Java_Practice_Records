@@ -1,3 +1,5 @@
+// Date: 28-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -19,7 +21,7 @@ public class Task19_ArraySorting {
             arr[i] = sc.nextInt();
         }
 
-        // Bubble Sort (Ascending Order)
+        // Bubble sort
         for (int i = 0; i < n - 1; i++) {
 
             for (int j = 0; j < n - 1 - i; j++) {

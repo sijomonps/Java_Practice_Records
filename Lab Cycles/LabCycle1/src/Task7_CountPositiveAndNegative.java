@@ -1,3 +1,5 @@
+// Date: 11-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -22,6 +24,7 @@ public class Task7_CountPositiveAndNegative {
         int negative = 0;
         int zero = 0;
 
+        // Count numbers
         for (int i = 0; i < n; i++) {
 
             if (arr[i] > 0) {

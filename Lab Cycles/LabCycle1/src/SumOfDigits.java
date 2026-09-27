@@ -1,7 +1,10 @@
+// Date: 23-06-2026
+
 package Other.LabCycle1.src;
 
 public class SumOfDigits {
 
+    // Method to calculate sum
     public int findSum(int number) {
 
         int sum = 0;

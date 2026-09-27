@@ -1,53 +1,40 @@
+// Date: 26-07-2026
+
 package Other.LabCycle2.src;
 
 import java.util.Scanner;
 
-/**
- * Question 17:
- * Write a Java program to demonstrate encapsulation by creating a class
- * with private data members and public getter and setter methods with validation.
- *
- * Concepts Demonstrated:
- * - Data Hiding (private access modifier)
- * - Encapsulation
- * - Public Getters (accessors) and Setters (mutators)
- * - Basic Input Validation inside setter
- */
 public class Question17_EncapsulationGettersSetters {
 
-    // BankAccount class demonstrating strict encapsulation
+    // BankAccount class
     static class BankAccount {
-        // Private fields - cannot be directly accessed or altered from outside the class
+        // Private data members
         private String accountNumber;
         private String accountHolderName;
         private double balance;
 
-        // Getter for accountNumber
+        // Getters and setters
         public String getAccountNumber() {
             return accountNumber;
         }
 
-        // Setter for accountNumber
         public void setAccountNumber(String accountNumber) {
             this.accountNumber = accountNumber;
         }
 
-        // Getter for accountHolderName
         public String getAccountHolderName() {
             return accountHolderName;
         }
 
-        // Setter for accountHolderName
         public void setAccountHolderName(String accountHolderName) {
             this.accountHolderName = accountHolderName;
         }
 
-        // Getter for balance
         public double getBalance() {
             return balance;
         }
 
-        // Setter for balance with data validation rule
+        // Setter with validation
         public void setBalance(double balance) {
             if (balance >= 0) {
                 this.balance = balance;
@@ -61,20 +48,20 @@ public class Question17_EncapsulationGettersSetters {
         Scanner scanner = new Scanner(System.in);
         BankAccount account = new BankAccount();
 
-        System.out.println("=== Question 17: Encapsulation with Getters & Setters ===\n");
-
+        // Read input
         System.out.print("Enter Account Number: ");
         String accNo = scanner.nextLine();
-        account.setAccountNumber(accNo); // Using setter
+        account.setAccountNumber(accNo);
 
         System.out.print("Enter Account Holder Name: ");
         String holderName = scanner.nextLine();
-        account.setAccountHolderName(holderName); // Using setter
+        account.setAccountHolderName(holderName);
 
         System.out.print("Enter Initial Balance: Rs. ");
         double bal = scanner.nextDouble();
-        account.setBalance(bal); // Using setter
+        account.setBalance(bal);
 
+        // Display details using getters
         System.out.println("\n--- Account Details (Accessed via Getters) ---");
         System.out.println("Account Number : " + account.getAccountNumber());
         System.out.println("Holder Name    : " + account.getAccountHolderName());

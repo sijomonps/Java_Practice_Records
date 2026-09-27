@@ -1,3 +1,5 @@
+// Date: 30-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -24,6 +26,7 @@ public class Task20_SearchElementInArray {
 
         boolean found = false;
 
+        // Search element in array
         for (int i = 0; i < n; i++) {
 
             if (arr[i] == search) {

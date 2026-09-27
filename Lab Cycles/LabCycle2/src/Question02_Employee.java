@@ -1,32 +1,23 @@
+// Date: 03-07-2026
+
 package Other.LabCycle2.src;
 
 import java.util.Scanner;
 
-/**
- * Question 2:
- * Write a Java program to create an Employee class with a parameterized constructor
- * to initialize employee name and salary, and display the details.
- *
- * Concepts Demonstrated:
- * - Parameterized Constructor
- * - Instance Variables
- * - Display Method
- */
 public class Question02_Employee {
 
     // Employee class
     static class Employee {
-        // Instance variables
         String name;
         double salary;
 
-        // Parameterized constructor to initialize instance variables
+        // Parameterized constructor
         public Employee(String empName, double empSalary) {
             name = empName;
             salary = empSalary;
         }
 
-        // Method to display employee details
+        // Display employee details
         public void display() {
             System.out.println("Employee Name   : " + name);
             System.out.println("Employee Salary : Rs. " + salary);
@@ -36,15 +27,14 @@ public class Question02_Employee {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        System.out.println("=== Question 2: Parameterized Constructor Demonstration ===\n");
-
+        // Read employee details
         System.out.print("Enter Employee Name: ");
         String name = scanner.nextLine();
 
         System.out.print("Enter Employee Salary: ");
         double salary = scanner.nextDouble();
 
-        // Creating Employee object by passing arguments to the parameterized constructor
+        // Create employee object
         Employee emp1 = new Employee(name, salary);
 
         System.out.println("\n--- Employee Details ---");

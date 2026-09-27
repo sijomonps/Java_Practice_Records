@@ -1,3 +1,5 @@
+// Date: 14-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -18,6 +20,7 @@ public class Task9_SwapTwoNumbers {
         System.out.println("A = " + a);
         System.out.println("B = " + b);
 
+        // Swap using temporary variable
         int temp = a;
         a = b;
         b = temp;

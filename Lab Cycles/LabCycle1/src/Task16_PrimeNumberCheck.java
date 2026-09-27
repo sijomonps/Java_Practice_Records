@@ -1,3 +1,5 @@
+// Date: 24-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -13,6 +15,7 @@ public class Task16_PrimeNumberCheck {
 
         boolean isPrime = true;
 
+        // Check for prime
         if (number <= 1) {
             isPrime = false;
         } else {

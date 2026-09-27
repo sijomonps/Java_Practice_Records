@@ -1,3 +1,5 @@
+// Date: 08-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -10,12 +12,12 @@ public class Task5_EmployeeSalaryCalculator {
         System.out.print("Enter Basic Salary: ");
         double basicSalary = sc.nextDouble();
 
-        // Calculations
+        // Calculate allowances and gross salary
         double da = (basicSalary * 10) / 100;
         double hra = (basicSalary * 15) / 100;
         double grossSalary = basicSalary + da + hra;
 
-        // Output
+        // Display salary details
         System.out.println("DA = " + da);
         System.out.println("HRA = " + hra);
         System.out.println("Gross Salary = " + grossSalary);

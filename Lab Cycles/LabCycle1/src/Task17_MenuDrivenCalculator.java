@@ -1,3 +1,5 @@
+// Date: 26-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -23,6 +25,7 @@ public class Task17_MenuDrivenCalculator {
         System.out.print("Enter second number: ");
         int b = sc.nextInt();
 
+        // Perform selected operation
         switch (choice) {
 
             case 1:

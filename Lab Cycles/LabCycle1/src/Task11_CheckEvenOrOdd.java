@@ -1,3 +1,5 @@
+// Date: 17-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -11,6 +13,7 @@ public class Task11_CheckEvenOrOdd  {
         System.out.print("Enter a number: ");
         int number = sc.nextInt();
 
+        // Check if number is even or odd
         if (number % 2 == 0) {
             System.out.println(number + " is Even");
         } else {

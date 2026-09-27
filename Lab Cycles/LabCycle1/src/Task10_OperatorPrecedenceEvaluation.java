@@ -1,3 +1,5 @@
+// Date: 15-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -23,6 +25,7 @@ public class Task10_OperatorPrecedenceEvaluation {
         System.out.print("Enter value of e: ");
         int e = sc.nextInt();
 
+        // Evaluate expression
         int result = a + b * c - d / e;
 
         System.out.println("Result = " + result);

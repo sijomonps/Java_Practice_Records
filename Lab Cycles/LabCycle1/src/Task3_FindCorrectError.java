@@ -1,3 +1,5 @@
+// Date: 05-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -5,7 +7,7 @@ import java.util.Scanner;
 public class Task3_FindCorrectError {
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in) /*Missing semicolon*/;
+        Scanner sc = new Scanner(System.in);
 
         int a = sc.nextInt();
         int b = sc.nextInt();
@@ -13,7 +15,7 @@ public class Task3_FindCorrectError {
 
         int sum = a + b + c;
 
-        /*double average = total / 0;   /*Wrong Verable Name and division by 0*/
+        // Calculate average
         double average = sum / 3.0;
 
         System.out.println("Average = " + average);

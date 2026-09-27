@@ -1,3 +1,5 @@
+// Date: 18-06-2026
+
 package Other.LabCycle1.src;
 
 import java.util.Scanner;
@@ -11,6 +13,7 @@ public class Task12_StudentGradeCalculator {
         System.out.print("Enter Marks: ");
         int marks = sc.nextInt();
 
+        // Calculate grade
         if (marks >= 90 && marks <= 100) {
             System.out.println("Grade = A");
         }

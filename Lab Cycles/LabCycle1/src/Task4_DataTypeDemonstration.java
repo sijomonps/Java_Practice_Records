@@ -1,8 +1,11 @@
+// Date: 06-06-2026
+
 package Other.LabCycle1.src;
 
 public class Task4_DataTypeDemonstration {
     public static void main(String[] args) {
 
+        // Primitive data types
         byte byteValue = 100;
         short shortValue = 25000;
         int intValue = 50000;
@@ -15,6 +18,7 @@ public class Task4_DataTypeDemonstration {
 
         boolean status = true;
 
+        // Display values
         System.out.println("Byte value      : " + byteValue);
         System.out.println("Short value     : " + shortValue);
         System.out.println("Integer value   : " + intValue);
