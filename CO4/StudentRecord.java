@@ -28,7 +28,7 @@ class Student extends Person{
 
 public class StudentRecord {
     public static void main(String[] args){
-        Student obj = new Student("Joseph", 23, 32, 85);
+        Student obj = new Student("John", 23, 32, 85);
         obj.display();
     }
 }
